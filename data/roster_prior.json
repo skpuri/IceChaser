@@ -1,10 +1,10 @@
 {
  "season": 20262027,
- "generated_at": "2026-11-27T07:03:21+00:00",
+ "generated_at": "2026-11-28T07:42:07+00:00",
  "fit_date": "2026-09-29",
  "source": {
   "players": "MoneyPuck season summaries 2023-2025 (https://moneypuck.com/moneypuck/playerData/seasonSummary/{year}/regular/{kind}.csv)",
-  "rosters": "NHL API rosters fetched 2026-11-27T07:03:21+00:00",
+  "rosters": "NHL API rosters fetched 2026-11-28T07:42:07+00:00",
   "method": "see backend/roster_prior.py docstring"
  },
  "constants": {
@@ -417,12 +417,12 @@
    ]
   },
   "BUF": {
-   "prior_elo": 1503.1,
-   "proj_points": 94.1,
-   "proj_points_vs_mean": 0.8,
-   "skater_gs": 761.6,
+   "prior_elo": 1504.8,
+   "proj_points": 94.6,
+   "proj_points_vs_mean": 1.3,
+   "skater_gs": 770.0,
    "goalie_gsax": 2.67,
-   "unknown_in_lineup": 1,
+   "unknown_in_lineup": 0,
    "lineup": [
     {
      "id": 8479420,
@@ -506,6 +506,15 @@
      "toi_per_gp_min": 14.2
     },
     {
+     "id": 8477839,
+     "name": "Conor Sheary",
+     "pos": "L",
+     "gp": 67,
+     "known": true,
+     "gs_per_gp": 0.295,
+     "toi_per_gp_min": 13.9
+    },
+    {
      "id": 8481522,
      "name": "Peyton Krebs",
      "pos": "C",
@@ -522,15 +531,6 @@
      "known": true,
      "gs_per_gp": 0.405,
      "toi_per_gp_min": 13.6
-    },
-    {
-     "id": 8484797,
-     "name": "Konsta Helenius",
-     "pos": "C",
-     "gp": 9,
-     "known": false,
-     "gs_per_gp": 0.193,
-     "toi_per_gp_min": 11.9
     },
     {
      "id": 8480839,
@@ -620,7 +620,7 @@
   "CAR": {
    "prior_elo": 1579.8,
    "proj_points": 114.4,
-   "proj_points_vs_mean": 21.1,
+   "proj_points_vs_mean": 21.0,
    "skater_gs": 1139.9,
    "goalie_gsax": 1.69,
    "unknown_in_lineup": 0,
@@ -1194,7 +1194,7 @@
    ]
   },
   "CHI": {
-   "prior_elo": 1447.2,
+   "prior_elo": 1447.1,
    "proj_points": 79.4,
    "proj_points_vs_mean": -13.9,
    "skater_gs": 488.3,
@@ -1386,7 +1386,7 @@
    ]
   },
   "COL": {
-   "prior_elo": 1567.9,
+   "prior_elo": 1567.8,
    "proj_points": 111.2,
    "proj_points_vs_mean": 17.9,
    "skater_gs": 1068.9,
@@ -1770,9 +1770,9 @@
    ]
   },
   "DET": {
-   "prior_elo": 1463.1,
+   "prior_elo": 1463.0,
    "proj_points": 83.6,
-   "proj_points_vs_mean": -9.7,
+   "proj_points_vs_mean": -9.8,
    "skater_gs": 561.6,
    "goalie_gsax": 3.69,
    "unknown_in_lineup": 0,
@@ -1973,7 +1973,7 @@
   "EDM": {
    "prior_elo": 1519.5,
    "proj_points": 98.4,
-   "proj_points_vs_mean": 5.2,
+   "proj_points_vs_mean": 5.1,
    "skater_gs": 847.0,
    "goalie_gsax": 1.58,
    "unknown_in_lineup": 0,
@@ -2364,9 +2364,9 @@
    ]
   },
   "LAK": {
-   "prior_elo": 1513.9,
+   "prior_elo": 1513.8,
    "proj_points": 97.0,
-   "proj_points_vs_mean": 3.7,
+   "proj_points_vs_mean": 3.6,
    "skater_gs": 818.6,
    "goalie_gsax": 1.76,
    "unknown_in_lineup": 0,
@@ -2556,7 +2556,7 @@
    ]
   },
   "MIN": {
-   "prior_elo": 1496.5,
+   "prior_elo": 1496.4,
    "proj_points": 92.4,
    "proj_points_vs_mean": -0.9,
    "skater_gs": 745.1,
@@ -2757,7 +2757,7 @@
    ]
   },
   "MTL": {
-   "prior_elo": 1516.5,
+   "prior_elo": 1516.4,
    "proj_points": 97.6,
    "proj_points_vs_mean": 4.3,
    "skater_gs": 786.0,
@@ -2949,7 +2949,7 @@
    ]
   },
   "NJD": {
-   "prior_elo": 1536.4,
+   "prior_elo": 1536.3,
    "proj_points": 102.9,
    "proj_points_vs_mean": 9.6,
    "skater_gs": 893.2,
@@ -3141,7 +3141,7 @@
    ]
   },
   "NSH": {
-   "prior_elo": 1476.0,
+   "prior_elo": 1475.9,
    "proj_points": 87.0,
    "proj_points_vs_mean": -6.3,
    "skater_gs": 644.5,
@@ -3333,7 +3333,7 @@
    ]
   },
   "NYI": {
-   "prior_elo": 1489.0,
+   "prior_elo": 1488.9,
    "proj_points": 90.4,
    "proj_points_vs_mean": -2.9,
    "skater_gs": 676.0,
@@ -3527,7 +3527,7 @@
   "NYR": {
    "prior_elo": 1488.8,
    "proj_points": 90.3,
-   "proj_points_vs_mean": -2.9,
+   "proj_points_vs_mean": -3.0,
    "skater_gs": 688.9,
    "goalie_gsax": 3.29,
    "unknown_in_lineup": 0,
@@ -3726,7 +3726,7 @@
    ]
   },
   "OTT": {
-   "prior_elo": 1512.3,
+   "prior_elo": 1512.2,
    "proj_points": 96.5,
    "proj_points_vs_mean": 3.2,
    "skater_gs": 826.2,
@@ -3918,9 +3918,9 @@
    ]
   },
   "PHI": {
-   "prior_elo": 1468.4,
+   "prior_elo": 1468.3,
    "proj_points": 84.9,
-   "proj_points_vs_mean": -8.3,
+   "proj_points_vs_mean": -8.4,
    "skater_gs": 592.5,
    "goalie_gsax": 2.64,
    "unknown_in_lineup": 1,
@@ -4110,7 +4110,7 @@
    ]
   },
   "PIT": {
-   "prior_elo": 1502.6,
+   "prior_elo": 1502.5,
    "proj_points": 94.0,
    "proj_points_vs_mean": 0.7,
    "skater_gs": 804.1,
@@ -4302,7 +4302,7 @@
    ]
   },
   "SEA": {
-   "prior_elo": 1455.7,
+   "prior_elo": 1455.6,
    "proj_points": 81.6,
    "proj_points_vs_mean": -11.7,
    "skater_gs": 544.7,
@@ -4496,7 +4496,7 @@
   "SJS": {
    "prior_elo": 1469.1,
    "proj_points": 85.2,
-   "proj_points_vs_mean": -8.1,
+   "proj_points_vs_mean": -8.2,
    "skater_gs": 625.5,
    "goalie_gsax": -3.08,
    "unknown_in_lineup": 1,
@@ -5070,7 +5070,7 @@
    ]
   },
   "TOR": {
-   "prior_elo": 1498.5,
+   "prior_elo": 1498.4,
    "proj_points": 92.9,
    "proj_points_vs_mean": -0.4,
    "skater_gs": 725.6,
@@ -5271,7 +5271,7 @@
    ]
   },
   "UTA": {
-   "prior_elo": 1529.9,
+   "prior_elo": 1529.8,
    "proj_points": 101.2,
    "proj_points_vs_mean": 7.9,
    "skater_gs": 898.5,
@@ -5463,7 +5463,7 @@
    ]
   },
   "VAN": {
-   "prior_elo": 1439.9,
+   "prior_elo": 1439.8,
    "proj_points": 77.4,
    "proj_points_vs_mean": -15.9,
    "skater_gs": 463.4,
@@ -5664,7 +5664,7 @@
    ]
   },
   "VGK": {
-   "prior_elo": 1522.4,
+   "prior_elo": 1522.3,
    "proj_points": 99.2,
    "proj_points_vs_mean": 5.9,
    "skater_gs": 870.0,
@@ -5856,7 +5856,7 @@
    ]
   },
   "WPG": {
-   "prior_elo": 1492.5,
+   "prior_elo": 1492.4,
    "proj_points": 91.3,
    "proj_points_vs_mean": -2.0,
    "skater_gs": 714.8,
