@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T02:05:04.824544Z",
-  "games_processed": 1741,
+  "updated_at": "2026-12-01T03:22:22.871577Z",
+  "games_processed": 1746,
   "k_factor": 10,
   "home_bonus": 100,
   "ot_discount": 0.5,
@@ -8,10 +8,10 @@
     "ANA": 1470.8,
     "BOS": 1525.7,
     "BUF": 1543.5,
-    "CAR": 1618.7,
-    "CBJ": 1459.4,
+    "CAR": 1623.1,
+    "CBJ": 1466.0,
     "CGY": 1452.7,
-    "CHI": 1424.6,
+    "CHI": 1431.7,
     "COL": 1590.4,
     "DAL": 1551.9,
     "DET": 1462.8,
@@ -21,74 +21,24 @@
     "MIN": 1568.0,
     "MTL": 1542.0,
     "NJD": 1525.2,
-    "NSH": 1509.7,
+    "NSH": 1503.9,
     "NYI": 1489.7,
-    "NYR": 1476.0,
-    "OTT": 1558.5,
-    "PHI": 1490.3,
-    "PIT": 1475.1,
+    "NYR": 1471.6,
+    "OTT": 1564.2,
+    "PHI": 1485.8,
+    "PIT": 1468.5,
     "SEA": 1451.6,
     "SJS": 1455.9,
     "STL": 1511.0,
     "TBL": 1560.3,
-    "TOR": 1425.6,
+    "TOR": 1430.1,
     "UTA": 1509.9,
     "VAN": 1343.2,
     "VGK": 1514.5,
-    "WPG": 1485.6,
+    "WPG": 1478.5,
     "WSH": 1510.4
   },
   "last_10_games": [
-    {
-      "game_id": 2026020420,
-      "date": "2026-11-28",
-      "home": "PIT",
-      "away": "TOR",
-      "home_win": true,
-      "overtime": true,
-      "home_elo_after": 1475.1,
-      "away_elo_after": 1425.6
-    },
-    {
-      "game_id": 2026020421,
-      "date": "2026-11-28",
-      "home": "CAR",
-      "away": "OTT",
-      "home_win": true,
-      "overtime": false,
-      "home_elo_after": 1618.7,
-      "away_elo_after": 1558.5
-    },
-    {
-      "game_id": 2026020422,
-      "date": "2026-11-28",
-      "home": "STL",
-      "away": "WSH",
-      "home_win": false,
-      "overtime": false,
-      "home_elo_after": 1511.0,
-      "away_elo_after": 1510.4
-    },
-    {
-      "game_id": 2026020423,
-      "date": "2026-11-28",
-      "home": "PHI",
-      "away": "NYI",
-      "home_win": false,
-      "overtime": false,
-      "home_elo_after": 1490.3,
-      "away_elo_after": 1489.7
-    },
-    {
-      "game_id": 2026020424,
-      "date": "2026-11-28",
-      "home": "DAL",
-      "away": "UTA",
-      "home_win": true,
-      "overtime": false,
-      "home_elo_after": 1551.9,
-      "away_elo_after": 1509.9
-    },
     {
       "game_id": 2026020425,
       "date": "2026-11-28",
@@ -138,6 +88,56 @@
       "overtime": true,
       "home_elo_after": 1525.7,
       "away_elo_after": 1343.2
+    },
+    {
+      "game_id": 2026020430,
+      "date": "2026-11-30",
+      "home": "NSH",
+      "away": "OTT",
+      "home_win": false,
+      "overtime": false,
+      "home_elo_after": 1503.9,
+      "away_elo_after": 1564.2
+    },
+    {
+      "game_id": 2026020431,
+      "date": "2026-11-30",
+      "home": "NYR",
+      "away": "CAR",
+      "home_win": false,
+      "overtime": false,
+      "home_elo_after": 1471.6,
+      "away_elo_after": 1623.1
+    },
+    {
+      "game_id": 2026020432,
+      "date": "2026-11-30",
+      "home": "PIT",
+      "away": "CBJ",
+      "home_win": false,
+      "overtime": false,
+      "home_elo_after": 1468.5,
+      "away_elo_after": 1466.0
+    },
+    {
+      "game_id": 2026020433,
+      "date": "2026-11-30",
+      "home": "TOR",
+      "away": "PHI",
+      "home_win": true,
+      "overtime": false,
+      "home_elo_after": 1430.1,
+      "away_elo_after": 1485.8
+    },
+    {
+      "game_id": 2026020434,
+      "date": "2026-11-30",
+      "home": "WPG",
+      "away": "CHI",
+      "home_win": false,
+      "overtime": false,
+      "home_elo_after": 1478.5,
+      "away_elo_after": 1431.7
     }
   ]
 }
