@@ -399,6 +399,15 @@ def generate_team_page(team, data):
         f.write(html)
 
 
+# Articles published as flat pages in the site root. The sitemap is rebuilt
+# wholesale on every run, so an article that is not listed here silently
+# disappears from it. Add the slug here when an article goes live.
+ARTICLES = [
+    "jets-red-wings-firmer-ground-2026.html",
+    "capitals-flames-calgary-rout-2026.html",
+]
+
+
 def generate_sitemap(data):
     """Generate sitemap.xml"""
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -413,6 +422,8 @@ def generate_sitemap(data):
         # run, so anything not listed here silently disappears from it.
         "https://icechaser.com/nhl/2025-26",
     ]
+    for slug in ARTICLES:
+        urls.append(f"https://icechaser.com/{slug}")
     for t in data["teams"]:
         urls.append(f"https://icechaser.com/nhl/teams/{t['teamAbbrev'].lower()}")
     
