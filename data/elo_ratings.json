@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T04:41:56.025531Z",
-  "games_processed": 1793,
+  "updated_at": "2026-12-08T03:04:45.378592Z",
+  "games_processed": 1796,
   "k_factor": 10,
   "home_bonus": 100,
   "ot_discount": 0.5,
@@ -9,10 +9,10 @@
     "BOS": 1522.9,
     "BUF": 1545.3,
     "CAR": 1615.8,
-    "CBJ": 1480.9,
+    "CBJ": 1484.6,
     "CGY": 1448.4,
     "CHI": 1421.4,
-    "COL": 1602.6,
+    "COL": 1605.0,
     "DAL": 1555.1,
     "DET": 1449.1,
     "EDM": 1536.6,
@@ -20,17 +20,17 @@
     "LAK": 1461.4,
     "MIN": 1577.9,
     "MTL": 1531.2,
-    "NJD": 1540.4,
+    "NJD": 1545.9,
     "NSH": 1498.1,
-    "NYI": 1483.1,
-    "NYR": 1472.6,
+    "NYI": 1480.7,
+    "NYR": 1467.2,
     "OTT": 1567.1,
     "PHI": 1476.9,
     "PIT": 1471.5,
     "SEA": 1453.4,
     "SJS": 1455.0,
     "STL": 1508.5,
-    "TBL": 1562.7,
+    "TBL": 1559.0,
     "TOR": 1424.1,
     "UTA": 1505.5,
     "VAN": 1334.5,
@@ -39,36 +39,6 @@
     "WSH": 1514.5
   },
   "last_10_games": [
-    {
-      "game_id": 2026020472,
-      "date": "2026-12-05",
-      "home": "VGK",
-      "away": "WPG",
-      "home_win": true,
-      "overtime": false,
-      "home_elo_after": 1519.1,
-      "away_elo_after": 1473.8
-    },
-    {
-      "game_id": 2026020473,
-      "date": "2026-12-05",
-      "home": "MIN",
-      "away": "PHI",
-      "home_win": true,
-      "overtime": false,
-      "home_elo_after": 1577.9,
-      "away_elo_after": 1476.9
-    },
-    {
-      "game_id": 2026020474,
-      "date": "2026-12-05",
-      "home": "LAK",
-      "away": "UTA",
-      "home_win": true,
-      "overtime": false,
-      "home_elo_after": 1461.4,
-      "away_elo_after": 1505.5
-    },
     {
       "game_id": 2026020475,
       "date": "2026-12-05",
@@ -138,6 +108,36 @@
       "overtime": false,
       "home_elo_after": 1453.4,
       "away_elo_after": 1545.3
+    },
+    {
+      "game_id": 2026020482,
+      "date": "2026-12-07",
+      "home": "NYI",
+      "away": "COL",
+      "home_win": false,
+      "overtime": true,
+      "home_elo_after": 1480.7,
+      "away_elo_after": 1605.0
+    },
+    {
+      "game_id": 2026020483,
+      "date": "2026-12-07",
+      "home": "TBL",
+      "away": "CBJ",
+      "home_win": false,
+      "overtime": true,
+      "home_elo_after": 1559.0,
+      "away_elo_after": 1484.6
+    },
+    {
+      "game_id": 2026020484,
+      "date": "2026-12-07",
+      "home": "NYR",
+      "away": "NJD",
+      "home_win": false,
+      "overtime": false,
+      "home_elo_after": 1467.2,
+      "away_elo_after": 1545.9
     }
   ]
 }
