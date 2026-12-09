@@ -403,6 +403,7 @@ def generate_team_page(team, data):
 # wholesale on every run, so an article that is not listed here silently
 # disappears from it. Add the slug here when an article goes live.
 ARTICLES = [
+    "capitals-rangers-east-bubble-2026.html",
     "jets-red-wings-firmer-ground-2026.html",
     "capitals-flames-calgary-rout-2026.html",
 ]

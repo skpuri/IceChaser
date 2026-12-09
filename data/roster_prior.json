@@ -1,10 +1,10 @@
 {
  "season": 20262027,
- "generated_at": "2026-12-07T09:42:39+00:00",
+ "generated_at": "2026-12-08T10:04:02+00:00",
  "fit_date": "2026-09-29",
  "source": {
   "players": "MoneyPuck season summaries 2023-2025 (https://moneypuck.com/moneypuck/playerData/seasonSummary/{year}/regular/{kind}.csv)",
-  "rosters": "NHL API rosters fetched 2026-12-07T09:42:39+00:00",
+  "rosters": "NHL API rosters fetched 2026-12-08T10:04:02+00:00",
   "method": "see backend/roster_prior.py docstring"
  },
  "constants": {
@@ -212,15 +212,6 @@
      "gsax_per_gp_raw": -0.25,
      "gsax_per_gp": -0.075,
      "role": "backup"
-    },
-    {
-     "id": 8476316,
-     "name": "Laurent Brossoit",
-     "gp": 24,
-     "known": true,
-     "gsax_per_gp_raw": 0.447,
-     "gsax_per_gp": 0.133,
-     "role": "third"
     }
    ]
   },
@@ -618,7 +609,7 @@
    ]
   },
   "CAR": {
-   "prior_elo": 1579.5,
+   "prior_elo": 1579.4,
    "proj_points": 114.4,
    "proj_points_vs_mean": 21.0,
    "skater_gs": 1139.9,
@@ -812,7 +803,7 @@
   "CBJ": {
    "prior_elo": 1500.0,
    "proj_points": 93.4,
-   "proj_points_vs_mean": 0.0,
+   "proj_points_vs_mean": -0.0,
    "skater_gs": 733.0,
    "goalie_gsax": 5.6,
    "unknown_in_lineup": 0,
@@ -1002,7 +993,7 @@
    ]
   },
   "CGY": {
-   "prior_elo": 1456.4,
+   "prior_elo": 1456.3,
    "proj_points": 81.9,
    "proj_points_vs_mean": -11.5,
    "skater_gs": 534.4,
@@ -1194,7 +1185,7 @@
    ]
   },
   "CHI": {
-   "prior_elo": 1446.9,
+   "prior_elo": 1446.8,
    "proj_points": 79.4,
    "proj_points_vs_mean": -14.0,
    "skater_gs": 488.3,
@@ -1386,7 +1377,7 @@
    ]
   },
   "COL": {
-   "prior_elo": 1567.6,
+   "prior_elo": 1567.5,
    "proj_points": 111.2,
    "proj_points_vs_mean": 17.8,
    "skater_gs": 1068.9,
@@ -1779,12 +1770,12 @@
    ]
   },
   "DET": {
-   "prior_elo": 1467.9,
-   "proj_points": 84.9,
-   "proj_points_vs_mean": -8.5,
-   "skater_gs": 586.5,
+   "prior_elo": 1470.2,
+   "proj_points": 85.5,
+   "proj_points_vs_mean": -7.9,
+   "skater_gs": 597.9,
    "goalie_gsax": 3.69,
-   "unknown_in_lineup": 0,
+   "unknown_in_lineup": 1,
    "lineup": [
     {
      "id": 8482078,
@@ -1940,13 +1931,13 @@
      "toi_per_gp_min": 16.1
     },
     {
-     "id": 8477971,
-     "name": "Andreas Englund",
+     "id": 8483679,
+     "name": "Anton Johansson",
      "pos": "D",
-     "gp": 38,
-     "known": true,
-     "gs_per_gp": 0.053,
-     "toi_per_gp_min": 12.9
+     "gp": 0,
+     "known": false,
+     "gs_per_gp": 0.193,
+     "toi_per_gp_min": 0.0
     }
    ],
    "goalies": [
@@ -1980,7 +1971,7 @@
    ]
   },
   "EDM": {
-   "prior_elo": 1514.0,
+   "prior_elo": 1513.9,
    "proj_points": 97.1,
    "proj_points_vs_mean": 3.7,
    "skater_gs": 821.6,
@@ -2181,7 +2172,7 @@
    ]
   },
   "FLA": {
-   "prior_elo": 1541.0,
+   "prior_elo": 1540.9,
    "proj_points": 104.2,
    "proj_points_vs_mean": 10.8,
    "skater_gs": 959.8,
@@ -2373,7 +2364,7 @@
    ]
   },
   "LAK": {
-   "prior_elo": 1513.6,
+   "prior_elo": 1513.5,
    "proj_points": 97.0,
    "proj_points_vs_mean": 3.6,
    "skater_gs": 818.6,
@@ -2565,7 +2556,7 @@
    ]
   },
   "MIN": {
-   "prior_elo": 1498.1,
+   "prior_elo": 1498.0,
    "proj_points": 92.9,
    "proj_points_vs_mean": -0.5,
    "skater_gs": 745.1,
@@ -2757,7 +2748,7 @@
    ]
   },
   "MTL": {
-   "prior_elo": 1516.2,
+   "prior_elo": 1516.1,
    "proj_points": 97.6,
    "proj_points_vs_mean": 4.3,
    "skater_gs": 786.0,
@@ -2949,7 +2940,7 @@
    ]
   },
   "NJD": {
-   "prior_elo": 1536.1,
+   "prior_elo": 1536.0,
    "proj_points": 102.9,
    "proj_points_vs_mean": 9.5,
    "skater_gs": 893.2,
@@ -3141,7 +3132,7 @@
    ]
   },
   "NSH": {
-   "prior_elo": 1483.0,
+   "prior_elo": 1482.9,
    "proj_points": 88.9,
    "proj_points_vs_mean": -4.5,
    "skater_gs": 680.0,
@@ -3333,7 +3324,7 @@
    ]
   },
   "NYI": {
-   "prior_elo": 1488.7,
+   "prior_elo": 1488.6,
    "proj_points": 90.4,
    "proj_points_vs_mean": -3.0,
    "skater_gs": 676.0,
@@ -3525,9 +3516,9 @@
    ]
   },
   "NYR": {
-   "prior_elo": 1491.5,
+   "prior_elo": 1491.4,
    "proj_points": 91.1,
-   "proj_points_vs_mean": -2.2,
+   "proj_points_vs_mean": -2.3,
    "skater_gs": 703.3,
    "goalie_gsax": 3.29,
    "unknown_in_lineup": 0,
@@ -3726,9 +3717,9 @@
    ]
   },
   "OTT": {
-   "prior_elo": 1512.0,
+   "prior_elo": 1511.9,
    "proj_points": 96.5,
-   "proj_points_vs_mean": 3.2,
+   "proj_points_vs_mean": 3.1,
    "skater_gs": 826.2,
    "goalie_gsax": -1.26,
    "unknown_in_lineup": 0,
@@ -3918,7 +3909,7 @@
    ]
   },
   "PHI": {
-   "prior_elo": 1468.1,
+   "prior_elo": 1468.0,
    "proj_points": 84.9,
    "proj_points_vs_mean": -8.4,
    "skater_gs": 592.5,
@@ -4119,7 +4110,7 @@
    ]
   },
   "PIT": {
-   "prior_elo": 1498.8,
+   "prior_elo": 1498.7,
    "proj_points": 93.1,
    "proj_points_vs_mean": -0.3,
    "skater_gs": 787.2,
@@ -4311,9 +4302,9 @@
    ]
   },
   "SEA": {
-   "prior_elo": 1457.0,
+   "prior_elo": 1456.9,
    "proj_points": 82.0,
-   "proj_points_vs_mean": -11.3,
+   "proj_points_vs_mean": -11.4,
    "skater_gs": 552.6,
    "goalie_gsax": -0.08,
    "unknown_in_lineup": 0,
@@ -4704,12 +4695,12 @@
    ]
   },
   "STL": {
-   "prior_elo": 1476.3,
+   "prior_elo": 1476.1,
    "proj_points": 87.1,
-   "proj_points_vs_mean": -6.2,
-   "skater_gs": 638.5,
+   "proj_points_vs_mean": -6.3,
+   "skater_gs": 637.8,
    "goalie_gsax": 1.53,
-   "unknown_in_lineup": 0,
+   "unknown_in_lineup": 1,
    "lineup": [
     {
      "id": 8480023,
@@ -4784,15 +4775,6 @@
      "toi_per_gp_min": 15.6
     },
     {
-     "id": 8484164,
-     "name": "Dalibor Dvorsky",
-     "pos": "R",
-     "gp": 73,
-     "known": true,
-     "gs_per_gp": 0.201,
-     "toi_per_gp_min": 14.2
-    },
-    {
      "id": 8484230,
      "name": "Otto Stenberg",
      "pos": "C",
@@ -4818,6 +4800,15 @@
      "known": true,
      "gs_per_gp": 0.129,
      "toi_per_gp_min": 12.3
+    },
+    {
+     "id": 8483463,
+     "name": "Aleksanteri Kaskimaki",
+     "pos": "C",
+     "gp": 5,
+     "known": false,
+     "gs_per_gp": 0.193,
+     "toi_per_gp_min": 10.4
     },
     {
      "id": 8476892,
@@ -4896,7 +4887,7 @@
    ]
   },
   "TBL": {
-   "prior_elo": 1544.6,
+   "prior_elo": 1544.5,
    "proj_points": 105.1,
    "proj_points_vs_mean": 11.8,
    "skater_gs": 944.6,
@@ -5088,7 +5079,7 @@
    ]
   },
   "TOR": {
-   "prior_elo": 1498.2,
+   "prior_elo": 1498.1,
    "proj_points": 92.9,
    "proj_points_vs_mean": -0.5,
    "skater_gs": 725.6,
@@ -5280,7 +5271,7 @@
    ]
   },
   "UTA": {
-   "prior_elo": 1529.6,
+   "prior_elo": 1529.5,
    "proj_points": 101.2,
    "proj_points_vs_mean": 7.8,
    "skater_gs": 898.5,
@@ -5472,9 +5463,9 @@
    ]
   },
   "VAN": {
-   "prior_elo": 1439.6,
+   "prior_elo": 1439.5,
    "proj_points": 77.4,
-   "proj_points_vs_mean": -15.9,
+   "proj_points_vs_mean": -16.0,
    "skater_gs": 463.4,
    "goalie_gsax": 0.75,
    "unknown_in_lineup": 2,
@@ -5579,13 +5570,13 @@
      "toi_per_gp_min": 11.9
     },
     {
-     "id": 8484406,
-     "name": "Ty Mueller",
+     "id": 8485385,
+     "name": "Braeden Cootes",
      "pos": "C",
-     "gp": 8,
+     "gp": 3,
      "known": false,
      "gs_per_gp": 0.193,
-     "toi_per_gp_min": 10.7
+     "toi_per_gp_min": 10.8
     },
     {
      "id": 8479425,
@@ -5673,7 +5664,7 @@
    ]
   },
   "VGK": {
-   "prior_elo": 1522.1,
+   "prior_elo": 1522.0,
    "proj_points": 99.2,
    "proj_points_vs_mean": 5.8,
    "skater_gs": 870.0,
@@ -5865,7 +5856,7 @@
    ]
   },
   "WPG": {
-   "prior_elo": 1488.6,
+   "prior_elo": 1488.5,
    "proj_points": 90.4,
    "proj_points_vs_mean": -3.0,
    "skater_gs": 697.1,
@@ -6057,9 +6048,9 @@
    ]
   },
   "WSH": {
-   "prior_elo": 1530.5,
+   "prior_elo": 1530.4,
    "proj_points": 101.4,
-   "proj_points_vs_mean": 8.1,
+   "proj_points_vs_mean": 8.0,
    "skater_gs": 877.3,
    "goalie_gsax": 6.41,
    "unknown_in_lineup": 1,
