@@ -406,6 +406,7 @@ ARTICLES = [
     "capitals-rangers-east-bubble-2026.html",
     "jets-red-wings-firmer-ground-2026.html",
     "capitals-flames-calgary-rout-2026.html",
+    "predators-blues-west-last-seat-2026.html",
 ]
 
 
