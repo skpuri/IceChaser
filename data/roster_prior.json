@@ -1,10 +1,10 @@
 {
  "season": 20262027,
- "generated_at": "2026-12-12T10:42:03+00:00",
+ "generated_at": "2026-12-13T11:03:58+00:00",
  "fit_date": "2026-09-29",
  "source": {
   "players": "MoneyPuck season summaries 2023-2025 (https://moneypuck.com/moneypuck/playerData/seasonSummary/{year}/regular/{kind}.csv)",
-  "rosters": "NHL API rosters fetched 2026-12-12T10:42:03+00:00",
+  "rosters": "NHL API rosters fetched 2026-12-13T11:03:58+00:00",
   "method": "see backend/roster_prior.py docstring"
  },
  "constants": {
@@ -1966,6 +1966,15 @@
      "known": true,
      "gsax_per_gp_raw": -0.079,
      "gsax_per_gp": -0.024,
+     "role": "third"
+    },
+    {
+     "id": 8485545,
+     "name": "Michal Postava",
+     "gp": 0,
+     "known": false,
+     "gsax_per_gp_raw": 0.0,
+     "gsax_per_gp": 0.0,
      "role": "third"
     }
    ]
