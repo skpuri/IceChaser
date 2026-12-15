@@ -1,10 +1,10 @@
 {
  "season": 20262027,
- "generated_at": "2026-12-13T11:03:58+00:00",
+ "generated_at": "2026-12-14T11:04:46+00:00",
  "fit_date": "2026-09-29",
  "source": {
   "players": "MoneyPuck season summaries 2023-2025 (https://moneypuck.com/moneypuck/playerData/seasonSummary/{year}/regular/{kind}.csv)",
-  "rosters": "NHL API rosters fetched 2026-12-13T11:03:58+00:00",
+  "rosters": "NHL API rosters fetched 2026-12-14T11:04:46+00:00",
   "method": "see backend/roster_prior.py docstring"
  },
  "constants": {
@@ -4108,12 +4108,12 @@
      "role": "backup"
     },
     {
-     "id": 8482783,
-     "name": "Aleksei Kolosov",
-     "gp": 21,
-     "known": true,
-     "gsax_per_gp_raw": -0.62,
-     "gsax_per_gp": -0.185,
+     "id": 8481707,
+     "name": "Erik Portillo",
+     "gp": 1,
+     "known": false,
+     "gsax_per_gp_raw": 0.0,
+     "gsax_per_gp": 0.0,
      "role": "third"
     }
    ]
@@ -5267,6 +5267,15 @@
      "gsax_per_gp_raw": 0.45,
      "gsax_per_gp": 0.134,
      "role": "backup"
+    },
+    {
+     "id": 8482515,
+     "name": "Artur Akhtyamov",
+     "gp": 3,
+     "known": false,
+     "gsax_per_gp_raw": 0.0,
+     "gsax_per_gp": 0.0,
+     "role": "third"
     }
    ]
   },
@@ -5570,13 +5579,13 @@
      "toi_per_gp_min": 11.9
     },
     {
-     "id": 8485385,
-     "name": "Braeden Cootes",
+     "id": 8484406,
+     "name": "Ty Mueller",
      "pos": "C",
-     "gp": 3,
+     "gp": 8,
      "known": false,
      "gs_per_gp": 0.193,
-     "toi_per_gp_min": 10.8
+     "toi_per_gp_min": 10.7
     },
     {
      "id": 8479425,
